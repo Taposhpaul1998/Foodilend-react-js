@@ -1,0 +1,31 @@
+.more__single--cart {
+    max-width: 100%;
+    transition: .3s ease;
+}
+
+.more__single--cart img {
+    margin-bottom: 16px;
+}
+
+.more__single--cart:hover {
+    cursor: pointer;
+}
+
+
+.more__single--cart h3 {
+    font-size: 1.125rem;
+    line-height: 28px;
+    letter-spacing: -0.7px;
+}
+
+.more__single--cart .circle {
+    width: 48px;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+.more__single--cart .fa-heart {
+    top: 30px;
+    right: 25px;
+}

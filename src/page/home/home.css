@@ -1,0 +1,677 @@
+/* hero section  */
+.hero__wrapper {
+    margin-top: 40px;
+    margin-bottom: 160px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+
+}
+
+.hero__slider {
+    overflow: hidden;
+}
+
+.hero__container {
+    border-radius: 43px;
+    overflow: hidden;
+}
+
+.hero__slider--left {
+    width: 620px;
+    height: 640px;
+    background-color: var(--var--bg-1);
+    padding: 50px;
+}
+
+.hero__slider--left .hot__resipes {
+    width: 162px;
+    background-color: #FFFFFF;
+    padding: 11px 20px 10px 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+    transition: .3s ease;
+}
+
+.hero__slider--left .hot__resipes img {
+    margin-right: 13px;
+}
+
+.hero__slider--left .hot__resipes:hover {
+    box-shadow: 0 6px 10px var(--var--bg-2);
+    cursor: pointer;
+}
+
+.hero__slider--left .hot__resipes span {
+    font-size: 0.875rem;
+    font-family: var(--var--inter);
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    color: var(--var--text-black);
+}
+
+.hero__title {
+    margin-bottom: 24px;
+}
+
+.hero__title h1 {
+    text-align: start;
+}
+
+.hero__discription {
+    margin-bottom: 30px;
+}
+
+.hero__discription p {
+    font-size: 1rem;
+    font-family: var(--var--inter);
+    font-weight: 400;
+    line-height: 28px;
+    color: var(--var--text-2);
+}
+
+.hero__slider--left .shape__btn {
+    margin-top: 99px;
+}
+
+.shape {
+    gap: 16px;
+}
+
+.shape h6 {
+    font-size: 1rem;
+    font-family: var(--var--inter);
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    color: var(--var--text-black);
+    margin-bottom: 8px;
+}
+
+.shape span {
+    font-size: 0.875rem;
+    font-family: var(--var--inter);
+    font-weight: 500;
+    letter-spacing: -0.3px;
+    color: var(--var--text-2);
+}
+
+.hero__slider--left .shape__btn .view__resipe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 36px;
+}
+
+.hero__slider--right {
+    width: 660px;
+    height: 640px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero__slider--right img {
+    width: 100%;
+    height: 100%;
+}
+
+.hero__slider--right .hero__right--badge {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 50px;
+    left: -50px;
+}
+
+/* categories section  */
+
+.categories__wrapper--container {
+    overflow: hidden;
+    padding-bottom: 183px;
+}
+
+.categories__title {
+    margin-bottom: 80px;
+}
+
+.categories__title .view__categories {
+    font-size: 1rem;
+    font-family: var(--var--inter);
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    background: var(--var--bg-1);
+    padding: 21px 27px 20px 27px;
+    border-radius: 16px;
+}
+
+.categories__title .view__categories:hover {
+    background: #FF7426;
+}
+
+.categories__cart {
+    width: 180px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 30px;
+    border-radius: 30px;
+}
+
+.categories__cart:hover {
+    transform: scale(1.1);
+}
+
+.categories__cart--break-fast {
+    background: linear-gradient(to top, rgba(112, 130, 70, 0.1), rgba(112, 130, 70, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--break-fast img {
+    filter: drop-shadow(21px 26px 11px rgba(112, 130, 70, 0.3));
+    z-index: -1;
+
+}
+
+.categories__cart--break-fast:hover {
+    background: linear-gradient(to top, rgba(112, 130, 70, 0.15), rgba(112, 130, 70, 0));
+    cursor: pointer;
+}
+
+.categories__cart--vegan {
+    background: linear-gradient(to top, rgba(108, 198, 63, 0.1), rgba(108, 198, 63, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--vegan img {
+    filter: drop-shadow(21px 26px 11px rgba(108, 198, 63, 0.3));
+    z-index: -1;
+
+}
+
+.categories__cart--vegan:hover {
+    background: linear-gradient(to top, rgba(108, 198, 63, 0.15), rgba(108, 198, 63, 0));
+    cursor: pointer;
+}
+
+.categories__cart--meat {
+    background: linear-gradient(to top, rgb(204, 38, 27, 0.1), rgb(204, 38, 27, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--meat img {
+    filter: drop-shadow(21px 17px 12px rgba(204, 38, 27, 0.2));
+    z-index: -1;
+
+}
+
+.categories__cart--meat:hover {
+    background: linear-gradient(to top, rgb(204, 38, 27, 0.15), rgb(204, 38, 27, 0));
+    cursor: pointer;
+}
+
+.categories__cart--dessert {
+    background: linear-gradient(to top, rgb(240, 158, 0, 0.1), rgb(240, 158, 0, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--dessert img {
+    filter: drop-shadow(10px 13px 13px rgb(240, 158, 0, 0.3));
+    z-index: -1;
+
+}
+
+.categories__cart--dessert:hover {
+    background: linear-gradient(to top, rgb(240, 158, 0, 0.15), rgb(240, 158, 0, 0));
+    cursor: pointer;
+}
+
+.categories__cart--lunch {
+    background: linear-gradient(to top, rgb(0, 0, 0, 0.1), rgb(0, 0, 0, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--lunch img {
+    filter: drop-shadow(10px 13px 13px rgb(240, 158, 0, 0.3));
+    z-index: -1;
+
+}
+
+.categories__cart--lunch:hover {
+    background: linear-gradient(to top, rgb(0, 0, 0, 0.15), rgb(0, 0, 0, 0));
+    cursor: pointer;
+}
+
+.categories__cart--chocoate {
+    background: linear-gradient(to top, rgb(0, 0, 0, 0.1), rgb(0, 0, 0, 0));
+    transition: .5s ease;
+}
+
+.categories__cart--chocoate img {
+    filter: drop-shadow(13px 13px 10px rgba(204, 38, 27, 0.4));
+    z-index: -1;
+
+}
+
+.categories__cart--chocoate:hover {
+    background: linear-gradient(to top, rgb(0, 0, 0, 0.15), rgb(0, 0, 0, 0));
+    cursor: pointer;
+}
+
+/* resipes section  */
+.resipes__wrapper {
+    margin-bottom: 143px;
+}
+
+.resipes__title {
+    text-align: center;
+    margin-bottom: 96px;
+}
+
+.section__discription--resipes {
+    width: 706px;
+}
+
+.resipes__title .section__title--resipes {
+    margin-bottom: 24px;
+}
+
+.resipes__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.single__cart--resipe {
+    padding: 16px 16px 32px 16px;
+    background: linear-gradient(to top, #E7F9FD, #e7f9fd00);
+    border-radius: 30px;
+}
+
+.single__cart--resipe:hover {
+    box-shadow: 0px 0px 32px rgb(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.single__cart--resipe img {
+    margin-bottom: 24px;
+}
+
+.single__cart--resipe h3 {
+    font-size: 1.5rem;
+    line-height: 32px;
+    letter-spacing: -1.0px;
+    padding: 0 8px;
+}
+
+.single__cart .time__name {
+    padding: 0 8px;
+}
+
+.single__cart .circle {
+    top: 36px;
+    right: 36px;
+}
+
+.single__cart .fa-heart {
+    top: 50px;
+    right: 46px;
+}
+
+/* learn more section  */
+.learn__more-wrapper {
+    margin-bottom: 160px;
+}
+
+.learn__more--container {
+    gap: 40px;
+}
+
+.learn__left {
+    width: 527px;
+    padding: 169px 0px 72px 0px;
+}
+
+.learn__section--title {
+    margin-bottom: 24px;
+}
+
+.learn__section--discription {
+    margin-right: 22px;
+    margin-bottom: 72px;
+}
+
+.learn__left .learn--btn {
+    padding: 21px 53px 22px 52px;
+}
+
+.learn__right {
+    width: 710px;
+    padding-top: 97px;
+    padding-left: 59px;
+    position: relative;
+}
+
+.learn__righ .learn__right-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.learn__right .img__chef {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.learn__right .img__onion {
+    position: absolute;
+    top: 97px;
+    right: 180px;
+}
+
+.learn__right .img__meat {
+    width: 80px;
+    height: 80px;
+    transform: rotate(-15deg);
+    position: absolute;
+    top: 70px;
+    left: 102px;
+}
+
+.learn__right .img__vegan {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 167px;
+    right: 36px;
+}
+
+.learn__right .img__tomatu {
+    position: absolute;
+    left: 34px;
+    bottom: 124px;
+}
+
+/* instagram section */
+
+.instagram__wrapper {
+    padding: 80px 0px;
+    background: linear-gradient(to top, #E7F9FD, #e7f9fd00);
+    margin-bottom: 160px;
+}
+
+.instagram__title {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.instagram__title .section__title {
+    margin-bottom: 24px;
+}
+
+.instagram__posts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+
+}
+
+.single__post {
+    background: #FFFFFF;
+}
+
+.post__header {
+    padding: 8.51px 7.73px;
+}
+
+.post__header i {
+    font-size: 0.6875rem;
+}
+
+.post__header .post__icon-name {
+    gap: 8px;
+}
+
+.post__header .post__icon-name .name__address {
+    display: flex;
+    flex-direction: column;
+}
+
+.post__header .post__icon-name .name__address span {
+    font-size: 8px;
+    font-family: var(--var--inter);
+    font-weight: 400;
+    color: #262626;
+    letter-spacing: 0.05px;
+}
+
+.post__header .post__icon-name .name__address .name {
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 14px;
+    letter-spacing: -0.08px;
+}
+
+.post__header .post__icon-name .name__address .name svg {
+    width: 7px;
+    height: 7px;
+}
+
+.post__slider {
+    position: relative;
+}
+
+.slider__img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.slider__img .img__number {
+    position: absolute;
+    top: 11px;
+    right: 11px;
+    padding: 4px 6px;
+    background: rgb(18, 18, 18, 0.7);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 400;
+    text-align: center;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.post__bottom {
+    padding: 10px 12px 10px 11px;
+}
+
+.icon__left {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.post__bottom p {
+    font-size: 10px;
+    font-family: var(--var--inter);
+    font-weight: 500;
+    line-height: 14px;
+    letter-spacing: -0.08px;
+    color: #262626;
+}
+
+.post__bottom p span {
+    font-weight: 700;
+}
+
+.post__bottom .post__date {
+    font-size: 8px;
+    font-family: var(--var--inter);
+    font-weight: 400;
+    letter-spacing: 0.04px;
+    color: rgb(0, 0, 0, 0.4);
+}
+
+.bottom__icon {
+    margin-bottom: 10px;
+}
+
+.bottom__icon i {
+    font-size: 17px;
+}
+
+.likes__info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 4px;
+}
+
+.likes__info img {
+    width: 13px;
+}
+
+.instagram__btn {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.btn__view--instagram {
+    display: inline-flex;
+    align-items: center;
+    padding: 19px 32px;
+}
+
+.btn__view--instagram .instra__icon {
+    margin-left: 15px;
+    font-size: 22px;
+}
+
+/* more resipes section  */
+.more__resipes-wrapper {
+    margin-bottom: 160px;
+}
+
+.more__resipes-title {
+    gap: 153px;
+    margin-bottom: 80px;
+}
+
+.more__resipes-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+
+/* resposive breakpoints  */
+
+@media (max-width: 1280px) {
+
+    /* hero section  */
+    .hero__wrapper {
+        margin-bottom: 80px;
+    }
+
+    /* categories section  */
+    .categories__wrapper--container {
+        padding-bottom: 80px;
+    }
+
+}
+
+@media (max-width: 980px) {
+    .btn {
+        font-size: 11px;
+    }
+
+    /* hero section  */
+    .hero__slider--left {
+        width: 620px;
+        height: 562px;
+        padding: 29px;
+    }
+
+    .hero__slider--left .shape__btn {
+        margin-top: 57px;
+    }
+
+    .shape h6 {
+        font-size: 13px;
+    }
+
+    .shape span {
+        font-size: 13px;
+    }
+
+    .hero__slider--left .shape__btn .view__resipe {
+        padding: 13px 20px;
+    }
+
+    .hero__slider--right {
+        height: 562px;
+    }
+
+    .hero__slider--right .hero__right--badge {
+        width: 105px;
+        height: 105px;
+        top: 30px;
+    }
+}
+
+/* tablet devise  */
+
+@media (max-width: 768px) {
+
+    .hero__slider--left {
+        width: 100%;
+        height: inherit;
+        padding: 45px;
+    }
+
+    .hero__discription p {
+        line-height: 22px;
+    }
+
+    .hero__slider--left .shape__btn {
+        justify-content: flex-start;
+        gap: 45px;
+        margin-top: 50px;
+    }
+
+    .hero__slider--right {
+        display: none;
+    }
+}
+
+/* mobile devise  */
+@media (max-width: 480px) {
+
+    /* hero section  */
+    .hero__slider--left {
+        padding: 29px 20px;
+    }
+
+    .hero__slider--left .shape__btn {
+        gap: 15px;
+        margin-top: 50px;
+    }
+
+    .hero__slider--right .hero__right--badge {
+        width: 65px;
+        height: 65px;
+        top: 12px;
+        left: 12px;
+    }
+
+    /* categories section  */
+    .categories__title {
+        flex-direction: column;
+        gap: 23px;
+    }
+
+}
